@@ -1,17 +1,26 @@
 # laudowicz.com
 
-The live site. Plain HTML, no build step.
+The live site. Plain HTML, one small build step.
 
-- `public/` — everything that gets served: `index.html` (the whole site, hash-routed),
-  `404.html`, `img/`, `logos/`, `fonts/` (self-hosted), `og.jpg`, icons,
-  `robots.txt`, `sitemap.xml`, `_headers`.
-- `wrangler.jsonc` — Cloudflare config. Static assets only, no Worker code.
+- `src/site.html` — the source of truth: every page in one file, the way the site was written.
+- `src/routes.json` — per page: title, description, share image, structured data.
+- `tools/build.py` — writes `public/**/index.html` (one file per page, holding only that page's
+  content), `public/sitemap.xml` and `public/feed.xml`.
+- `tools/check.py` — loads every built page as https://laudowicz.com at 11 widths, day and night,
+  and with JavaScript off. `python3 tools/check.py quick` runs three widths.
+- `tools/patchlib.py` — assert-before-replace helper for changing `src/site.html` safely.
+- `public/` — everything that gets served. `img/`, `logos/`, `fonts/`, `og/`, `lang/de.json`,
+  `404.html`, `llms.txt`, `robots.txt`, `_headers` are edited directly.
+  **`public/**/index.html` is generated. Do not edit it by hand.**
+- `src/worker.js`, `wrangler.jsonc` — Cloudflare Worker: redirects and static assets.
 
-## Deploying
+## Changing the site
 
-Pushing to `main` deploys automatically through Cloudflare Workers Builds.
+1. Patch `src/site.html` (never rewrite it; use `tools/patchlib.py`).
+2. `python3 tools/build.py`
+3. `python3 tools/check.py`
+4. Commit and push to `main`. Cloudflare Workers Builds deploys in about 40 seconds.
 
-- Deploy command: `npx wrangler deploy`
-- Preview (non-production branches): `npx wrangler versions upload`
-
-Nothing is compiled or minified. What is in `public/` is exactly what visitors get.
+A new page needs a container in `src/site.html`, an entry in the `pg` map inside `route()`,
+and an entry in `src/routes.json`. Any new English string needs a German entry in
+`public/lang/de.json` in the same change.

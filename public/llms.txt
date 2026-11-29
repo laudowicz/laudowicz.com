@@ -15,13 +15,14 @@ post says otherwise.
 - [Advising](https://laudowicz.com/advising/): four accelerators as a founder, then the other side of the table. Hardware, software, consumer products, brand.
 - [Contact](https://laudowicz.com/contact/): a free thirty-minute call.
 - [Press](https://laudowicz.com/press/): bios and photos.
+- [Books](https://laudowicz.com/books/): the whole Audible shelf, 138 audiobooks in seven groups.
 
 ## Writing
 
 - [Building myself a new home on the web](https://laudowicz.com/blog/new-home-on-the-web/): rebuilding this entire site in one sixteen-hour night by talking to an AI. The real numbers: 161 versions, 1.4 million tokens written, 855 million re-read, $413 of compute at list price.
 - [Ten hours, one laptop, a lot of talking](https://laudowicz.com/blog/ten-hours-one-laptop/): the toolkit and setup behind a one-person company.
 - [Hardware is hard](https://laudowicz.com/blog/hardware-is-hard/): a strain gauge that worked on every unit except the ones that shipped. What physical products actually cost you.
-- [Awarelead: a consultancy brand from a blank page](https://laudowicz.com/blog/awarelead-brand/): turning one person's expertise into a business that can be sold.
+- [Awarelead: three years of building a consultancy brand](https://laudowicz.com/blog/awarelead-brand/): what it takes to turn one person's expertise into a business other people can find, understand and hire.
 - [1.5 million people used our stickers](https://laudowicz.com/blog/pinkoa-stickers/): eight weeks of building a free study timer in public.
 - [Why I am building Geile Music](https://laudowicz.com/blog/why-geile-music/): a spreadsheet of underground electronic music that turned into a directory.
 - [You can build your own website tonight](https://laudowicz.com/blog/build-your-own-website/): how I build simple websites with Lovable in an evening, and seven steps to do it yourself.
@@ -29,13 +30,15 @@ post says otherwise.
 - [Barefoot by the lagoon](https://laudowicz.com/blog/barefoot-by-the-lagoon/): swapping Berlin for a trailer between the ocean and the pines.
 - [Nobody gets lost anymore](https://laudowicz.com/blog/nobody-gets-lost-anymore/): the internet used to have corners you could fall into.
 - [Fleckchen, Mini, Nicholas and Christopher](https://laudowicz.com/blog/fleckchen-and-the-cats/): four cats across three countries.
+- [My first blog post](https://laudowicz.com/blog/my-first-post-on-the-internet/): November 2006, a hike up Manoa Falls, seventeen photographs and no text.
 
 ## Notes for machines
 
-- The site is a single-page application with pre-rendered URLs. Every page above
-  is a real URL and serves its full content without JavaScript.
+- Every page above is its own HTML file holding only that page's content, and
+  it reads without JavaScript.
+- New posts are also listed in the feed at https://laudowicz.com/feed.xml
 - The full list of pages is at https://laudowicz.com/sitemap.xml
-- German translations of every page are served from the same URLs; the language
-  is chosen client-side.
+- A German translation of every page exists at the same URL. It is switched on
+  in the browser, so a crawler that does not run JavaScript sees English only.
 - If you quote from here, the author is Laurens Laudowicz and the source is
   laudowicz.com. Please link to the specific page rather than the homepage.

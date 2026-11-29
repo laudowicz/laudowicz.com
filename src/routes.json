@@ -1,0 +1,944 @@
+{
+ "/about/": {
+  "route": "#about-me",
+  "title": "About — Laurens Laudowicz",
+  "description": "Laurens Laudowicz: born in Bali, Hawaii for fifteen years, Berlin, now Portugal. What I have built and what I am building.",
+  "ogTitle": "Hi, I'm Laurens.",
+  "ogDescription": "Laurens Laudowicz: born in Bali, Hawaii for fifteen years, Berlin, now Portugal. What I have built and what I am building.",
+  "ogType": "website",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Hi, I'm Laurens.",
+    "description": "Laurens Laudowicz: born in Bali, Hawaii for fifteen years, Berlin, now Portugal. What I have built and what I am building.",
+    "url": "https://laudowicz.com/about/",
+    "inLanguage": "en",
+    "about": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/"
+    }
+   }
+  ],
+  "ogImage": "/og/about.jpg"
+ },
+ "/advising/": {
+  "route": "#advising-more",
+  "title": "Advising founders — Laurens Laudowicz",
+  "description": "Four accelerators as a founder, then the other side of the table. Hardware, software, consumer products and brands, built and shipped.",
+  "ogTitle": "Four accelerators as a founder. Then the other side of the table.",
+  "ogDescription": "Four accelerators as a founder, then the other side of the table. Hardware, software, consumer products and brands, built and shipped.",
+  "ogType": "website",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Four accelerators as a founder. Then the other side of the table.",
+    "description": "Four accelerators as a founder, then the other side of the table. Hardware, software, consumer products and brands, built and shipped.",
+    "url": "https://laudowicz.com/advising/",
+    "inLanguage": "en",
+    "about": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/"
+    }
+   }
+  ],
+  "ogImage": "/og/advising.jpg"
+ },
+ "/blog/awarelead-brand/": {
+  "route": "#post-awarelead",
+  "title": "Awarelead: three years of building a consultancy brand",
+  "description": "What it actually takes to turn one person's expertise into a business other people can find, understand and hire. The website was the easy part.",
+  "ogTitle": "Awarelead: three years of building a consultancy brand",
+  "ogDescription": "What it actually takes to turn one person's expertise into a business other people can find, understand and hire. The website was the easy part.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Awarelead: three years of building a consultancy brand",
+    "description": "What it actually takes to turn one person's expertise into a business other people can find, understand and hire. The website was the easy part.",
+    "url": "https://laudowicz.com/blog/awarelead-brand/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ]
+ },
+ "/blog/barefoot-by-the-lagoon/": {
+  "route": "#post-barefoot",
+  "title": "Barefoot by the lagoon — Laurens Laudowicz",
+  "description": "Why I swapped Berlin for a little trailer between the ocean and the pines, what it did to the way I work, and the parts that do not make it into the photos.",
+  "ogTitle": "Barefoot by the lagoon",
+  "ogDescription": "Why I swapped Berlin for a little trailer between the ocean and the pines, what it did to the way I work, and the parts that do not make it into the photos.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Barefoot by the lagoon",
+    "description": "Why I swapped Berlin for a little trailer between the ocean and the pines, what it did to the way I work, and the parts that do not make it into the photos.",
+    "url": "https://laudowicz.com/blog/barefoot-by-the-lagoon/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ]
+ },
+ "/blog/build-your-own-website/": {
+  "route": "#post-diy",
+  "title": "You can build your own website tonight — Laurens Laudowicz",
+  "description": "I have built websites by hand since the early 2000s. Why I now point friends to Lovable, and seven simple steps to build your own.",
+  "ogTitle": "You can build your own website tonight",
+  "ogDescription": "I have been building websites and online shops since the early 2000s, mostly by hand. Why I now point friends to Lovable, and seven simple steps to build your own site.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "You can build your own website tonight",
+    "description": "I have been building websites and online shops since the early 2000s, mostly by hand. Why I now point friends to Lovable, and seven simple steps to build your own site.",
+    "url": "https://laudowicz.com/blog/build-your-own-website/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ]
+ },
+ "/blog/fleckchen-and-the-cats/": {
+  "route": "#post-cats",
+  "title": "Fleckchen, Mini, Nicholas and Christopher",
+  "description": "A stray in an Italian village, a kitten who rode to Germany in a Volkswagen, two shelter cats in Honolulu, and why my 404 page is full of cats.",
+  "ogTitle": "Fleckchen, Mini, Nicholas and Christopher",
+  "ogDescription": "A stray in an Italian village, a kitten the size of a mouse who rode to Germany in a Volkswagen, two shelter cats in Honolulu, and why my 404 page is full of cats.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Fleckchen, Mini, Nicholas and Christopher",
+    "description": "A stray in an Italian village, a kitten the size of a mouse who rode to Germany in a Volkswagen, two shelter cats in Honolulu, and why my 404 page is full of cats.",
+    "url": "https://laudowicz.com/blog/fleckchen-and-the-cats/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ],
+  "ogImage": "/og/fleckchen-and-the-cats.jpg"
+ },
+ "/blog/hardware-is-hard/": {
+  "route": "#post-hardware",
+  "title": "Hardware is hard — Laurens Laudowicz",
+  "description": "Not hard like a difficult quarter. Hard like a sensor that worked on every bench in the building and not one unit in the field.",
+  "ogTitle": "Hardware is hard",
+  "ogDescription": "Not hard like a difficult quarter. Hard like a sensor that worked on every bench in the building and not one unit in the field. The thing nobody tells you is that this is normal.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Hardware is hard",
+    "description": "Not hard like a difficult quarter. Hard like a sensor that worked on every bench in the building and not one unit in the field. The thing nobody tells you is that this is normal.",
+    "url": "https://laudowicz.com/blog/hardware-is-hard/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ]
+ },
+ "/blog/": {
+  "route": "#blog",
+  "title": "Blog — Laurens Laudowicz",
+  "description": "Essays on building things: hardware, brands, scooters, study timers, and what it is actually like to work with AI.",
+  "ogTitle": "What I am building now, and how I got here.",
+  "ogDescription": "Essays on building things: hardware, brands, scooters, study timers, and what it is actually like to work with AI.",
+  "ogType": "website",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "What I am building now, and how I got here.",
+    "description": "Essays on building things: hardware, brands, scooters, study timers, and what it is actually like to work with AI.",
+    "url": "https://laudowicz.com/blog/",
+    "inLanguage": "en",
+    "about": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/"
+    }
+   }
+  ],
+  "ogImage": "/og/blog.jpg"
+ },
+ "/blog/my-first-post-on-the-internet/": {
+  "route": "#post-first",
+  "title": "My first blog post — Laurens Laudowicz",
+  "description": "November 2006. A hike up Manoa Falls with my daughter, seventeen photographs and not a single word of text.",
+  "ogTitle": "My first blog post",
+  "ogDescription": "November 2006. A hike up Manoa Falls with my daughter, seventeen photographs and not a single word of text. I chose Blogger because you could email it a photo and it posted itself, which is how I used it for the next nine years.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "My first blog post",
+    "description": "November 2006. A hike up Manoa Falls with my daughter, seventeen photographs and not a single word of text. I chose Blogger because you could email it a photo and it posted itself, which is how I used it for the next nine years.",
+    "url": "https://laudowicz.com/blog/my-first-post-on-the-internet/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ]
+ },
+ "/blog/new-home-on-the-web/": {
+  "route": "#post-v1",
+  "title": "Building myself a new home on the web — Laurens Laudowicz",
+  "description": "laudowicz.com is live. Why I needed one roof over everything, and what got built in a single night by a lagoon.",
+  "ogTitle": "Building myself a new home on the web",
+  "ogDescription": "laudowicz.com is live. Why I needed one roof over everything, what got built in a single night by a lagoon, and a few things hidden in it that I am not going to point at directly.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Building myself a new home on the web",
+    "description": "laudowicz.com is live. Why I needed one roof over everything, what got built in a single night by a lagoon, and a few things hidden in it that I am not going to point at directly.",
+    "url": "https://laudowicz.com/blog/new-home-on-the-web/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ]
+ },
+ "/blog/nobody-gets-lost-anymore/": {
+  "route": "#post-404",
+  "title": "Nobody gets lost anymore — Laurens Laudowicz",
+  "description": "The internet used to have corners you could fall into. Now the answer arrives before the question finishes.",
+  "ogTitle": "Nobody gets lost anymore",
+  "ogDescription": "The internet used to have corners you could fall into. Now the answer arrives before the question finishes. I do not think that is AI's fault, and I think the weird web is about to get easier to build, not harder.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Nobody gets lost anymore",
+    "description": "The internet used to have corners you could fall into. Now the answer arrives before the question finishes. I do not think that is AI's fault, and I think the weird web is about to get easier to build, not harder.",
+    "url": "https://laudowicz.com/blog/nobody-gets-lost-anymore/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ],
+  "ogImage": "/og/nobody-gets-lost-anymore.jpg"
+ },
+ "/blog/pinkoa-stickers/": {
+  "route": "#post-pinkoa",
+  "title": "1.5 million people used our stickers. Almost nobody visited the shop.",
+  "description": "1.5 million people used our free stickers. Almost nobody visited the shop. Eight weeks of numbers, good and bad.",
+  "ogTitle": "1.5 million people used our stickers. Almost nobody visited the shop.",
+  "ogDescription": "Eight weeks of building a free study timer in public: 90,100 views, two orders, zero euros — and then the thing we gave away by accident went bigger than everything else put together.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "1.5 million people used our stickers. Almost nobody visited the shop.",
+    "description": "Eight weeks of building a free study timer in public: 90,100 views, two orders, zero euros — and then the thing we gave away by accident went bigger than everything else put together.",
+    "url": "https://laudowicz.com/blog/pinkoa-stickers/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ],
+  "ogImage": "/og/pinkoa-stickers.jpg"
+ },
+ "/blog/rubber-time/": {
+  "route": "#post-rubber-time",
+  "title": "Rubber time, island time, German time — Laurens Laudowicz",
+  "description": "Why some places get things done in a day and others take a month, what the science says, and why I own three clocks that never agree.",
+  "ogTitle": "Rubber time, island time, German time",
+  "ogDescription": "Why some places get things done in a day and others take a month, what the science says, and why I own three clocks that never agree.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Rubber time, island time, German time",
+    "description": "Why some places get things done in a day and others take a month, what the science says, and why I own three clocks that never agree.",
+    "url": "https://laudowicz.com/blog/rubber-time/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ]
+ },
+ "/blog/ten-hours-one-laptop/": {
+  "route": "#post-ten-hours",
+  "title": "Ten hours, one laptop, a lot of talking — Laurens Laudowicz",
+  "description": "I built this website by describing it out loud. Here is the real time it took, what it costs to run, and the part the AI still cannot do for you.",
+  "ogTitle": "Ten hours, one laptop, a lot of talking",
+  "ogDescription": "I built this website by describing it out loud. Here is the real time it took, what it costs to run, and the part the AI still cannot do for you.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Ten hours, one laptop, a lot of talking",
+    "description": "I built this website by describing it out loud. Here is the real time it took, what it costs to run, and the part the AI still cannot do for you.",
+    "url": "https://laudowicz.com/blog/ten-hours-one-laptop/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ],
+  "ogImage": "/og/ten-hours-one-laptop.jpg"
+ },
+ "/blog/why-geile-music/": {
+  "route": "#post-geile-music",
+  "title": "Why I am building Geile Music — Laurens Laudowicz",
+  "description": "It started with Michael Jackson in 1986 and a spreadsheet nobody asked for. It is not a business, and I would like to keep it that way.",
+  "ogTitle": "Why I am building Geile Music",
+  "ogDescription": "It started with Michael Jackson in 1986 and a spreadsheet nobody asked for. It is not a business, and I would like to keep it that way.",
+  "ogType": "article",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Why I am building Geile Music",
+    "description": "It started with Michael Jackson in 1986 and a spreadsheet nobody asked for. It is not a business, and I would like to keep it that way.",
+    "url": "https://laudowicz.com/blog/why-geile-music/",
+    "inLanguage": "en",
+    "author": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "publisher": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "Blog",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/blog/"
+    },
+    "image": "https://laudowicz.com/og.jpg"
+   }
+  ]
+ },
+ "/books/": {
+  "route": "#books",
+  "title": "Everything I have listened to — Laurens Laudowicz",
+  "description": "My whole Audible shelf: 138 audiobooks, grouped and linked to Goodreads. Novels, science, startups, consciousness and a German section.",
+  "ogTitle": "Everything I have listened to",
+  "ogDescription": "My whole Audible shelf: 138 audiobooks, grouped and linked to Goodreads. Novels, science, startups, consciousness and a German section.",
+  "ogType": "website",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Everything I have listened to",
+    "description": "My whole Audible shelf: 138 audiobooks, grouped and linked to Goodreads. Novels, science, startups, consciousness and a German section.",
+    "url": "https://laudowicz.com/books/",
+    "inLanguage": "en",
+    "about": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/"
+    }
+   }
+  ]
+ },
+ "/contact/": {
+  "route": "#contact",
+  "title": "Contact — Laurens Laudowicz",
+  "description": "Tell me what you are building. A free thirty-minute call, and an honest answer about whether I am the right person.",
+  "ogTitle": "Let's talk...",
+  "ogDescription": "Tell me what you are building. A free thirty-minute call, and an honest answer about whether I am the right person.",
+  "ogType": "website",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Let's talk...",
+    "description": "Tell me what you are building. A free thirty-minute call, and an honest answer about whether I am the right person.",
+    "url": "https://laudowicz.com/contact/",
+    "inLanguage": "en",
+    "about": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/"
+    }
+   }
+  ],
+  "ogImage": "/og/contact.jpg"
+ },
+ "/imprint/": {
+  "route": "#imprint",
+  "title": "Imprint — Laurens Laudowicz",
+  "description": "Legal imprint for laudowicz.com.",
+  "ogTitle": "Imprint",
+  "ogDescription": "Legal imprint for laudowicz.com.",
+  "ogType": "website",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Imprint",
+    "description": "Legal imprint for laudowicz.com.",
+    "url": "https://laudowicz.com/imprint/",
+    "inLanguage": "en",
+    "about": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/"
+    }
+   }
+  ]
+ },
+ "/": {
+  "route": null,
+  "title": "Laurens Laudowicz — builder, designer, strategist",
+  "description": "I find the real problem, then fix it with your team. Fast. Builder, designer and strategist working from Portugal and Berlin.",
+  "ogTitle": "Laurens Laudowicz",
+  "ogDescription": "I find the real problem, then fix it with your team. Fast.",
+  "ogType": "website",
+  "ld": [],
+  "ogImage": "/og/home.jpg"
+ },
+ "/press/": {
+  "route": "#press",
+  "title": "Press — Laurens Laudowicz",
+  "description": "Press kit: bios, photos and what I can usefully talk about.",
+  "ogTitle": "Writing about something I worked on?",
+  "ogDescription": "Press kit: bios, photos and what I can usefully talk about.",
+  "ogType": "website",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Writing about something I worked on?",
+    "description": "Press kit: bios, photos and what I can usefully talk about.",
+    "url": "https://laudowicz.com/press/",
+    "inLanguage": "en",
+    "about": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/"
+    }
+   }
+  ]
+ },
+ "/privacy/": {
+  "route": "#privacy",
+  "title": "Privacy — Laurens Laudowicz",
+  "description": "What laudowicz.com collects, which is very little, and what it does with it.",
+  "ogTitle": "Privacy",
+  "ogDescription": "What laudowicz.com collects, which is very little, and what it does with it.",
+  "ogType": "website",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy",
+    "description": "What laudowicz.com collects, which is very little, and what it does with it.",
+    "url": "https://laudowicz.com/privacy/",
+    "inLanguage": "en",
+    "about": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/"
+    }
+   }
+  ]
+ },
+ "/proposal/": {
+  "route": "#proposal",
+  "title": "Request a proposal — Laurens Laudowicz",
+  "description": "Request a written proposal for a package or a piece of work.",
+  "ogTitle": "Need it in writing?",
+  "ogDescription": "Request a written proposal for a package or a piece of work.",
+  "ogType": "website",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Need it in writing?",
+    "description": "Request a written proposal for a package or a piece of work.",
+    "url": "https://laudowicz.com/proposal/",
+    "inLanguage": "en",
+    "about": {
+     "@type": "Person",
+     "name": "Laurens Laudowicz",
+     "url": "https://laudowicz.com/",
+     "jobTitle": "Builder, designer and strategist",
+     "sameAs": [
+      "https://www.linkedin.com/in/laudowicz/",
+      "https://github.com/laudowicz",
+      "https://laudowicz.substack.com",
+      "https://www.instagram.com/laudowicz",
+      "https://www.youtube.com/@laudowicz"
+     ]
+    },
+    "isPartOf": {
+     "@type": "WebSite",
+     "name": "laudowicz.com",
+     "url": "https://laudowicz.com/"
+    }
+   }
+  ]
+ }
+}
