@@ -15,8 +15,12 @@
 *{box-sizing:border-box}
 @property --mark{syntax:"<color>";inherits:true;initial-value:#ff8fc0}
 @keyframes rainbow{0%,100%{--mark:#ff8fc0}25%{--mark:#b99cff}50%{--mark:#7cc8ff}75%{--mark:#ffe14d}}
+@keyframes sunset{0%,100%{--mark:#ffc24a}20%{--mark:#ffa32b}45%{--mark:#ff6a3d}70%{--mark:#ef4a6b}88%{--mark:#c061d6}}
 :root:not(.night):not(.picked){animation:rainbow 28s linear infinite}
 :root.picked:not(.night){--mark:var(--pick)}
+:root.night:not(.pickedn){animation:sunset 34s linear infinite}
+:root.night.pickedn{--mark:var(--pickn)}
+:root.night{--btn:var(--mark)}
 .pick{display:flex;gap:8px;align-items:center;font-size:18px}
 .fcall{background:var(--mark);color:#131217;font-weight:600;text-decoration:none;padding:8px 16px;border-radius:999px}
 .pick button[aria-pressed="true"]{outline:2.5px solid var(--ink)}
@@ -270,7 +274,7 @@ dialog::backdrop{background:rgba(10,8,14,.55)}
 .chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 .card{background:var(--soft);border-radius:22px;padding:28px;display:grid;gap:10px;align-content:start}
-footer{border-top:1px solid var(--line);padding-block:48px 110px}
+footer{position:relative;overflow-x:clip;border-top:1px solid var(--line);padding-block:48px 110px}
 footer .in{display:block}
 .fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}
 .fbrand{grid-column:1/-1;display:grid;gap:10px;align-content:start;color:var(--mut)}
@@ -376,8 +380,13 @@ nav button.soonl{font:inherit;color:inherit;background:none;border:0;padding:0;c
 :root.night .pkwrap>.tabs,:root.night .pkwrap>.pk{opacity:.22;filter:grayscale(1) blur(.6px);pointer-events:none;user-select:none}
 :root.night .spray{display:block;position:absolute;left:50%;top:46%;transform:translate(-50%,-50%) rotate(-7deg);font:400 clamp(2.4rem,7vw,5.5rem)/1 "Permanent Marker",cursive;color:var(--mark);white-space:nowrap;text-shadow:0 0 24px color-mix(in srgb,var(--mark) 60%,transparent),3px 3px 0 rgba(0,0,0,.4);pointer-events:none;z-index:2}
 :root.night .spray::after{content:"";position:absolute;left:-.22em;right:-.22em;top:55%;height:.16em;background:var(--mark);border-radius:999px;transform:rotate(2deg);opacity:.85;filter:blur(1.5px)}
-.bugs{position:fixed;left:0;right:0;bottom:calc(6px + env(safe-area-inset-bottom,0px));height:0;z-index:24;pointer-events:none}
-.bug{position:absolute;bottom:0;font-size:24px;line-height:1;border:0;background:none;padding:2px;cursor:pointer;pointer-events:auto;transition:left 7s ease-in-out}
+.bugs{position:absolute;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom,0px));height:0;z-index:24;pointer-events:none}
+.bug{position:absolute;bottom:0;font-size:21px;line-height:1;border:0;background:none;padding:2px;cursor:pointer;pointer-events:auto;opacity:.6;transition:left 7s ease-in-out,opacity .3s ease}
+.bug:hover,.bug:focus-visible{opacity:1}
+@media(min-width:1025px){.bug{font-size:18px;opacity:.45}}
+.bugnote{display:none}
+:root.night .bugnote{display:block;margin:30px 0 0;text-align:center;font:700 17px/1.45 Caveat,cursive;color:var(--mut)}
+:root.night .bugnote a{color:var(--mark)}
 .bug .f{display:inline-block}.bug i{display:inline-block;font-style:normal}.bug.vibe i{animation:vibe .5s ease-in-out infinite alternate}.bug.walk i{animation:walk .26s steps(2) infinite}
 .bug.fast.vibe i{animation-duration:.25s}
 @keyframes vibe{0%{transform:translateY(0) rotate(-6deg)}100%{transform:translateY(-6px) rotate(6deg)}}
@@ -800,6 +809,7 @@ nav button.soonl{font:inherit;color:inherit;background:none;border:0;padding:0;c
     <nav aria-label="Listen"><h4>Listen</h4><a href="https://soundcloud.com/laudowicz" target="_blank" rel="noopener">SoundCloud</a><a href="https://open.spotify.com/user/1213189791/playlists" target="_blank" rel="noopener">Spotify</a><button type="button" class="soonl" data-co="Podcast guest">Podcast<span class="sp"><i aria-hidden="true"></i>in the works</span></button></nav>
   </div>
   <div class="fbot"><span>&copy; 2026 <button class="rbw" id="rbw" type="button" aria-label="A hidden rainbow"><svg viewBox="0 0 24 14" aria-hidden="true"><g fill="none" stroke-width="2"><path d="M2 13a10 10 0 0 1 20 0" stroke="#ff5c5c"/><path d="M5 13a7 7 0 0 1 14 0" stroke="#ffe14d"/><path d="M8 13a4 4 0 0 1 8 0" stroke="#7cc8ff"/></g></svg></button> Laurens Laudowicz</span><span class="fnote">You scrolled all the way down. Yay! I <button class="hrt" id="hrt" type="button" aria-label="Send hearts">&hearts;</button> you already.</span><span><a href="/imprint/" data-r="#imprint">Imprint</a> &middot; <a href="/privacy/" data-r="#privacy">Privacy</a> &middot; <a href="#" data-cookies>Cookie settings</a> &middot; <a href="https://laudowicz.com/404" target="_blank" rel="noopener" title="The 404 page">Lost? 🐈</a></span></div>
+<p class="bugnote">Bugs are welcome down here. If you find a real one on the site, <a href="/contact/" data-r="#contact">tell me</a> and I will owe you something.</p>
 </div></footer>
 
 <button class="music" id="music" type="button">Want some music while you look around?</button>
@@ -1068,10 +1078,19 @@ $("plSrcs").addEventListener("click",function(e){var a=e.target.closest("a");if(
 $("plPlay").addEventListener("click",function(){var d=PL[mood][src],e=d.e||d.sc,r=this.getBoundingClientRect();if(e&&EMB){showPl(true);toast("Press play in the player below.");return}toast(e?"Plays right here once this is live on laudowicz.com.":"Nothing to play there yet.",r.left+r.width/2,r.top-110)});
 
 drawPl();
-// a colour for everybody
-var cols=["#ff8fc0","#b99cff","#7cc8ff","#ffe14d"];
-$("pick").insertAdjacentHTML("beforeend",cols.map(function(c){return '<button type="button" style="background:'+c+'" aria-label="Use this colour" data-c="'+c+'"></button>'}).join("")+'<button type="button" data-c="" style="background:conic-gradient(#ff8fc0,#b99cff,#7cc8ff,#ffe14d,#ff8fc0)" aria-label="Back to all colours" class="rbsw"></button>');
-$("pick").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.c){R.style.setProperty("--pick",b.dataset.c);R.classList.add("picked")}else R.classList.remove("picked");[].forEach.call(this.querySelectorAll("button"),function(x){x.setAttribute("aria-pressed",String(x===b))})});
+// a colour for everybody, and a different set once the lights are off
+var COLS={day:["#ff8fc0","#b99cff","#7cc8ff","#ffe14d"],night:["#ffc24a","#ff6a3d","#3ddc97","#c061d6"]},
+AUTO={day:"conic-gradient(#ff8fc0,#b99cff,#7cc8ff,#ffe14d,#ff8fc0)",night:"conic-gradient(#ffc24a,#ffa32b,#ff6a3d,#ef4a6b,#c061d6,#ffc24a)"};
+function drawPick(){var n=R.classList.contains("night"),k=n?"night":"day",
+ chosen=(n?R.classList.contains("pickedn"):R.classList.contains("picked"))?R.style.getPropertyValue(n?"--pickn":"--pick").trim():"";
+ $("pick").innerHTML=COLS[k].map(function(c){return '<button type="button" style="background:'+c+'" aria-label="Use this colour" data-c="'+c+'" aria-pressed="'+(c===chosen)+'"></button>'}).join("")
+  +'<button type="button" data-c="" style="background:'+AUTO[k]+'" aria-label="'+(n?"Let the evening glow shift":"Back to all colours")+'" class="rbsw" aria-pressed="'+(!chosen)+'"></button>'}
+drawPick();
+$("pick").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var n=R.classList.contains("night");
+ if(b.dataset.c){R.style.setProperty(n?"--pickn":"--pick",b.dataset.c);R.classList.add(n?"pickedn":"picked")}else R.classList.remove(n?"pickedn":"picked");
+ [].forEach.call(this.querySelectorAll("button"),function(x){x.setAttribute("aria-pressed",String(x===b))})});
+(function(){var was=R.classList.contains("night");
+ new MutationObserver(function(){var n=R.classList.contains("night");if(n!==was){was=n;drawPick()}}).observe(R,{attributes:true,attributeFilter:["class"]})})();
 // polaroids
 var pics=[["img/me/2026-lisbon.jpg","2026","Lisbon"],["img/me/2026.jpg","2025","Berlin"],["img/me/2024.jpg","2024","Leipzig"],["img/me/2023.jpg","2023","Cape Town, South Africa"],["img/me/2022.jpg","2022","Somewhere in Italy"],["img/me/2021.jpg","2021","Ullsteinhaus, Berlin"],["img/me/2020.jpg","2020","Corona year"],["img/me/2019.jpg","2019","Okai days"],["img/me/2017.jpg","2018","Stark days"],["img/me/2017b.jpg","2017","Lanikai, Hawaii"],["img/me/2016.jpg","2016","Juicies"],["img/me/2015.jpg","2015","San Francisco"],["img/me/2014.jpg","2014","Shenzhen"],["img/me/2013.jpg","2013","Honolulu"],["img/me/2012.jpg","2012","30,000 cables in a van"],["img/me/2011.jpg","2011","The first prototypes"]],pi=0;
 function drawStack(){$("stack").innerHTML=pics.map(function(p,i){var k=(i-pi+pics.length)%pics.length;return '<span class="pol" style="z-index:'+(20-k)+';transform:rotate('+(k*4-3)+'deg) translate('+(k*6)+'px,'+(k*5)+'px);opacity:'+(k>2?0:1)+'"><span class="ph" style="padding:0;overflow:hidden"><img src="'+p[0]+'" alt="'+(k?'':'Laurens, '+p[1])+'" loading="lazy"></span><span class="cap"><span>'+p[2]+'</span><span>'+p[1]+'</span></span></span>'}).join("")}
@@ -1197,20 +1216,23 @@ setTimeout(function(){B.classList.remove("spin");D.remove();on=0},T+800)})})();
 (function(){var S=document.getElementById("slot");if(!S)return;var W=["a website","an app","a platform","an AI assistant","an internal tool","a dashboard","a prototype","a marketplace","an automation","a little shop","a merch drop","a flyer","a logo","a pitch deck"],i=0;
 function spin(){var n=0,t=setInterval(function(){i=(i+1)%W.length;S.textContent=W[i];n++;if(n>6){clearInterval(t);S.classList.remove("roll");void S.offsetWidth;S.classList.add("roll")}},70)}
 S.addEventListener("click",spin);setInterval(function(){if(document.documentElement.classList.contains("night")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){i=(i+1)%W.length;S.textContent=W[i];S.classList.remove("roll");void S.offsetWidth;S.classList.add("roll")}},2600)})();
-(function(){var R=document.documentElement,box=null,T=[],onS=null;
-var BUGS=["🐜","🐞","🕷️","🪲","🦗","🐛","🐝","🦋","🐌","🪳"],SAY=["Shh, we're vibing.","🎶","Great song!","Join us?","Not now, it's my song.","This is the bug party.","Turn it up!","Who invited you? Kidding."];
+(function(){var R=document.documentElement,box=null,T=[],onS=null,io=null;
+var BUGS=["🐜","🐞","🕷️","🪲","🦗","🐛","🐝","🦋","🐌","🪳"],SAY=["Shh, we're vibing.","🎶","Great song!","Join us?","Not now, it's my song.","This is the bug party.","Turn it up!","We are the good kind.","Found a real one? Tell Lau.","Report the other kind."],HELLO=["We are the good kind 🐞","Found a real bug? Tell Lau."];
 function spot(){return 6+Math.random()*86}
-function start(){if(box||matchMedia("(prefers-reduced-motion: reduce)").matches)return;box=document.createElement("div");box.className="bugs";document.body.appendChild(box);
+function start(){if(box||matchMedia("(prefers-reduced-motion: reduce)").matches)return;var foot=document.querySelector("footer");if(!foot)return;box=document.createElement("div");box.className="bugs";foot.appendChild(box);
+ function say(b,txt,ms){if(b.querySelector(".bugsay"))return;var t=document.createElement("span");t.className="bugsay";t.textContent=txt;b.appendChild(t);T.push(setTimeout(function(){t.remove()},ms||2600))}
  function release(i){var e=BUGS[i],b=document.createElement("button");b.type="button";b.className="bug walk";b.setAttribute("aria-label","A bug at the party");var fromLeft=i%2===0;b.style.left=(fromLeft?-6:104)+"vw";b.innerHTML="<span class=\"f\"><i>"+e+"</i></span>";b.dataset.dir=fromLeft?1:-1;box.appendChild(b);
   T.push(setTimeout(function(){go(b,spot())},60));
+  if(i===1||i===5)T.push(setTimeout(function(){say(b,HELLO[i===1?0:1],3600)},1900+(i===5?2800:0)));
   b.addEventListener("click",function(){if(b.querySelector(".bugsay"))return;var t=document.createElement("span");t.className="bugsay";t.textContent=SAY[Math.floor(Math.random()*SAY.length)];b.appendChild(t);b.classList.add("fast");setTimeout(function(){t.remove();b.classList.remove("fast");var cur=parseFloat(b.style.left);go(b,Math.max(4,Math.min(94,cur+(Math.random()<.5?-1:1)*(6+Math.random()*10))))},1400)})}
- function prog(){var h=document.documentElement.scrollHeight-window.innerHeight;return h>40?Math.min(1,Math.max(0,(window.scrollY||window.pageYOffset)/h)):1}
  var out=0;
- function tick(){if(!box)return;var p=prog(),n=BUGS.length;while(out<n&&p>=0.06+0.9*(out/(n-1)))release(out++);if(out>=n&&onS){removeEventListener('scroll',onS);removeEventListener('resize',onS);onS=null}}
- onS=tick;addEventListener('scroll',onS,{passive:true});addEventListener('resize',onS,{passive:true});tick();
+ function arrive(){if(!box||out)return;out=1;for(var i=0;i<BUGS.length;i++)(function(k){T.push(setTimeout(function(){if(box)release(k)},k*420))})(i);
+  if(io){io.disconnect();io=null}if(onS){removeEventListener('scroll',onS);removeEventListener('resize',onS);onS=null}}
+ if(window.IntersectionObserver){io=new IntersectionObserver(function(es){if(es.some(function(x){return x.isIntersecting}))arrive()},{rootMargin:"0px 0px -12% 0px"});io.observe(foot)}
+ else{onS=function(){var h=document.documentElement.scrollHeight-window.innerHeight;if(h<40||(window.scrollY||window.pageYOffset)/h>=0.92)arrive()};addEventListener('scroll',onS,{passive:true});onS()}
  (function wander(){T.push(setTimeout(function(){if(!box)return;var bs=box.querySelectorAll(".bug.vibe");if(bs.length){var b=bs[Math.floor(Math.random()*bs.length)];go(b,spot())}wander()},4000+Math.random()*4000))})()}
 function go(b,x){var cur=parseFloat(b.style.left);b.classList.remove("vibe");b.classList.add("walk");b.firstChild.style.transform=x<cur?"scaleX(1)":"scaleX(-1)";b.style.left=x+"vw";setTimeout(function(){b.classList.remove("walk");b.classList.add("vibe")},7000)}
-function stop(){T.forEach(clearTimeout);T=[];if(onS){removeEventListener('scroll',onS);removeEventListener('resize',onS);onS=null}if(box){box.remove();box=null}}
+function stop(){T.forEach(clearTimeout);T=[];if(io){io.disconnect();io=null}if(onS){removeEventListener('scroll',onS);removeEventListener('resize',onS);onS=null}if(box){box.remove();box=null}}
 function check(){R.classList.contains("night")?start():stop()}
 new MutationObserver(check).observe(R,{attributes:true,attributeFilter:["class"]});check();
 var ball=document.getElementById("ball");if(ball)ball.addEventListener("click",function(){if(!box)return;box.querySelectorAll(".bug").forEach(function(b){b.classList.add("fast")});setTimeout(function(){if(box)box.querySelectorAll(".bug").forEach(function(b){b.classList.remove("fast")})},7000)})})();
