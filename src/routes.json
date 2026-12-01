@@ -514,16 +514,16 @@
  },
  "/blog/pinkoa-stickers/": {
   "route": "#post-pinkoa",
-  "title": "1.5 million people used our stickers. Almost nobody visited the shop.",
-  "description": "1.5 million people used our free stickers. Almost nobody visited the shop. Eight weeks of numbers, good and bad.",
-  "ogTitle": "1.5 million people used our stickers. Almost nobody visited the shop.",
+  "title": "11 million people used our stickers. Now the shop has to catch up.",
+  "description": "11 million people used our free stickers. Now the shop has to catch up. Eight weeks of numbers, good and bad.",
+  "ogTitle": "11 million people used our stickers. Now the shop has to catch up.",
   "ogDescription": "Eight weeks of building a free study timer in public: 90,100 views, two orders, zero euros — and then the thing we gave away by accident went bigger than everything else put together.",
   "ogType": "article",
   "ld": [
    {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "1.5 million people used our stickers. Almost nobody visited the shop.",
+    "headline": "11 million people used our stickers. Now the shop has to catch up.",
     "description": "Eight weeks of building a free study timer in public: 90,100 views, two orders, zero euros — and then the thing we gave away by accident went bigger than everything else put together.",
     "url": "https://laudowicz.com/blog/pinkoa-stickers/",
     "inLanguage": "en",
